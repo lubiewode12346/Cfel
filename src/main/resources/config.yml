@@ -1,0 +1,63 @@
+# ==========================================================
+# KONFIGURACJA EVENTOWEK (po zmianach wpisz /eventoeczki reload)
+# ==========================================================
+
+przedmioty:
+  kajdanki:
+    material: IRON_BARS
+    nazwa: "&c&lKajdanki"
+    custom-model-data: 1001
+    czas-blokady-sekundy: 30
+    cooldown-sekundy: 45
+    lore:
+      - "&7Uderz gracza (LPM), aby go zakuć!"
+      - "&8» &7Blokuje rzucanie pereł oraz latanie na &e30 sekund&7."
+
+  harnas:
+    material: POTION
+    nazwa: "&6&lHarnaś"
+    custom-model-data: 1002
+    czas-efektow-sekundy: 180
+    # Format efektow: NAZWA_EFEKTU:POZIOM
+    efekty:
+      - "STRENGTH:3"
+      - "SPEED:3"
+      - "RESISTANCE:3"
+      - "REGENERATION:3"
+      - "FIRE_RESISTANCE:3"
+      - "JUMP_BOOST:3"
+      - "ABSORPTION:3"
+      - "HASTE:3"
+    lore:
+      - "&7Wypij lub kliknij PPM, aby poczuć moc!"
+      - "&8» &7Nadaje wszystkie efekty do walki na poziomie &eIII&7."
+
+  rozdzka-admina:
+    material: BLAZE_ROD
+    nazwa: "&4&lRóżdżka Admina"
+    custom-model-data: 1003
+    latanie-w-rece: true
+    niesmiertelnosc-w-rece: true
+    wyslij-na-spawn: true
+    komenda-spawn: "spawn"
+    lore:
+      - "&7Potężny artefakt administracji."
+      - "&8» &7Trzymanie w ręku: &eLatanie (/fly) + Nieśmiertelność"
+      - "&8» &7Uderzenie / PPM na gracza: &c100^100^100 obrażeń &7+ &eSpawn"
+
+  anarchiczny-set:
+    custom-model-data: 1004
+    zasieg-kratek: 8.0
+    czas-zamrozenia-sekundy: 10
+    poziom-sily-dla-ciebie: 2
+    czas-sily-sekundy: 10
+    cooldown-sekundy: 45
+    helm-nazwa: "&4&lAnarchiczny Hełm III"
+    klata-nazwa: "&4&lAnarchiczna Klata III"
+    spodnie-nazwa: "&4&lAnarchiczne Spodnie III"
+    buty-nazwa: "&4&lAnarchiczne Buty III"
+    lore:
+      - "&7Część &4Anarchicznego Setu III"
+      - "&8» &7Załóż cały set i kliknij &e3x SHIFT&7:"
+      - "&8  • &bZamraża przeciwnika w pobliżu na &f10 sek"
+      - "&8  • &cNadaje Ci efekt Siły II na &f10 sek"

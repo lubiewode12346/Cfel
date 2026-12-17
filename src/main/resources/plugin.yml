@@ -1,0 +1,11 @@
+name: MojPlugin
+version: '1.4.0'
+main: pl.twojplugin.MojPlugin
+api-version: '1.21'
+description: Plugin z eventowkami konfigurowanymi w config.yml
+commands:
+  eventoeczki:
+    description: Nadaje przedmioty eventowe z config.yml
+    usage: /eventoeczki [reload | cmd <numer>]
+    aliases: [eventoweczki]
+    permission: mojplugin.admin
